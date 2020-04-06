@@ -7,6 +7,7 @@ Note: It might need to be broken down into smaller projects for each.
 ### ideas
 - Meditation
 - Anger Management
+Add a summary of each topic
 
 ## Add Tools page
 - Add a timer that can be used for breathing
